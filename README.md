@@ -9,7 +9,7 @@
 ## 🧠 About Me
 
 * 💻 Currently learning **Web Development**
-* ⚡ Exploring **Machine Learning & AI**
+* ⚡ Learning **Machine Learning & AI**
 * 🏀 Basketball player 
 * 🔥 Building projects every day to improve problem-solving
 * 🎯 Goal: Become a strong developer + competitive programmer
